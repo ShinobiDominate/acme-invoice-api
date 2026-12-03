@@ -2,6 +2,10 @@
 
 ## 2026-12-03
 
+- Updated transitive dev dependencies; no runtime change.
+
+## 2026-12-03
+
 - Retry logic was duplicated in three places; moved to one helper.
 
 ## 2026-12-03
