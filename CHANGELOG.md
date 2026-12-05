@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05
+
+- Config with no optional keys used to throw.
+
 ## 2026-12-03
 
 - Updated transitive dev dependencies; no runtime change.
